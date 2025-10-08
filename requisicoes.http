@@ -1,0 +1,57 @@
+### 🧪 Criar novo aluno
+POST http://localhost:8080/alunos
+Content-Type: application/json
+
+{
+  "nome": "Murilo Albuquerque",
+  "dataNascimento": "2004-07-21",
+  "telefone": "(82) 99999-0000",
+  "matriculas": [
+    {
+      "codigoMatricula": "MAT-001",
+      "nomeCurso": "Engenharia de Software",
+      "dataInicio": "2025-01-10"
+    },
+    {
+      "codigoMatricula": "MAT-002",
+      "nomeCurso": "Arquitetura de Software",
+      "dataInicio": "2025-02-01"
+    }
+  ]
+}
+
+###
+
+### 📋 Listar todos os alunos
+GET http://localhost:8080/alunos
+Accept: application/json
+
+###
+
+### 🔍 Buscar aluno por ID
+GET http://localhost:8080/alunos/1
+Accept: application/json
+
+###
+
+### ✏️ Atualizar aluno
+PUT http://localhost:8080/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "Murilo Atualizado",
+  "dataNascimento": "2004-07-21",
+  "telefone": "(82) 98888-1111",
+  "matriculas": [
+    {
+      "codigoMatricula": "MAT-001",
+      "nomeCurso": "Java Avançado",
+      "dataInicio": "2025-03-15"
+    }
+  ]
+}
+
+###
+
+### ❌ Deletar aluno
+DELETE http://localhost:8080/alunos/1
